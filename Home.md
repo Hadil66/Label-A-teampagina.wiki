@@ -1,1 +1,9 @@
-Welcome to the the-startup-responsive-interactieve-website wiki!
+Dit is de wiki van de Label A teampagina.
+
+* 1. Analyseren
+* 2. Ontwerpen
+* 3. Bouwen
+* 4. Integreren
+* 5. Testen
+
+
